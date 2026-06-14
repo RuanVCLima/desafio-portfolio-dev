@@ -1,0 +1,65 @@
+.trabalho {
+    background-image: url(./assets/Background_Contacts.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 1336px;
+    height: 917px;
+    display: grid;
+    img{
+        padding: 16px;
+        border-radius: 25px;
+        width: 306px;
+        height: 156px;
+        object-fit: cover;
+    }
+}
+
+.projetos{
+    display: grid;
+    justify-content: center;
+    grid-template-areas: 
+   "a b c"
+   "d e f";
+    div{
+        background-color: var(--gray-400);
+        margin: 16px;
+        width: 330px;
+        height: 280px;
+        align-text: center;
+        border-radius: 16px;
+        
+    }
+    h3{
+        font: var(--title-sm);
+        color: var(--gray-100);
+        padding-left: 35px;
+        
+        }
+}
+
+.travelgram{
+    grid-area: a;
+}
+
+.tech-news{
+    grid-area: b;
+
+}
+
+.pagina-de-receita{
+    grid-area: c;
+}
+
+.zingen{
+    grid-area: d;
+}
+
+.refund{
+    grid-area: e;
+
+}
+
+.pagina-de-turismo{
+    grid-area: f;
+}

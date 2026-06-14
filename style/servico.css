@@ -1,0 +1,48 @@
+.servico{
+    display: grid;
+    width: 1336px;
+    height: 480px;
+    background-color: var(--gray-600);
+    padding-bottom: 100px;
+}
+
+.container{
+    display: grid;
+    justify-content: center;
+    grid-template-areas: 
+    "a b c"
+    ;
+    div{
+        display: grid;
+        align-items: center;
+        align-content: center;
+        justify-content: center;
+        justify-items: center;
+        width: 280px;
+        height: 155px;
+        border: 2px solid var(--gray-400);
+        border-radius: 20px;
+        margin: 20px;
+        img{
+            display: grid;
+            align-items: start;
+            align-content: start;
+            justify-content: start;
+            justify-items: start;
+            padding-top: 20px;
+            padding-bottom: 10px;
+            display: block;
+            margin: 0 auto;
+            
+        }
+        h1{
+            font-size: var(--title-sm);
+            color: var(--gray-100);
+        }
+        p{
+            font-size: var(--text-sm);
+            color: var(--gray-200);
+        }
+
+    }
+}
