@@ -3,10 +3,10 @@
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    width: 1336px;
+    width: 100%;
     height: 917px;
     display: grid;
-    img{
+    & img{
         padding: 16px;
         border-radius: 25px;
         width: 306px;
@@ -21,6 +21,7 @@
     grid-template-areas: 
    "a b c"
    "d e f";
+   margin-bottom: 100px;
     div{
         background-color: var(--gray-400);
         margin: 16px;
