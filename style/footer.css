@@ -19,21 +19,18 @@ footer{
 }
 
 #socials{
-    display: grid;
+    display: flex;
+    flex-direction: column;
     gap: 20px;
     align-items: center;
     justify-content: center;
-    align-content: center;
-    flex-wrap: wrap;
-
     a{
         display: flex;
-        justify-content: center;
-        align-content: center;
+        align-items: center;
+        justify-content: space-between;
+        padding: 33px;
         width: 300px;
         height: 33px;
-        padding: 30px 30px;
-
         gap: 8px;
         background-color: var(--gray-400);
         border-radius: 8px;
@@ -41,6 +38,12 @@ footer{
         img{
             display: block;
             height: min-content;
+            padding: 0px;
+            margin: 0px;
+        }
+        span{
+            display: flex;
+            gap: 15px;
         }
     }
 }
